@@ -1,4 +1,6 @@
-# Proposed input and output dictionary
+# Data dictionary
+
+The Stage 3 loaders use the six CSV and three JSON schemas below. Agent skills and availability use quoted comma lists. A window is YYYY-MM-DDTHH:MM/YYYY-MM-DDTHH:MM. Boolean flags accept true or false. Activity timestamps use YYYY-MM-DDTHH:MM:SS. The staffing CSV is available. Later exports remain proposals.
 
 ## 11   Input specifications
 

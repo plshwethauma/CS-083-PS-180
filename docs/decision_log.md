@@ -1,8 +1,8 @@
-# Stage 1 design decisions
+# Design and implementation decisions
 
 ## 18   Technical decision log
 
-These are decisions adopted in the proposal. Their implementation and verification await approval.
+The student confirmed design approval. Decisions about later stages are proposals until implemented.
 
 | ID | Choice | Reason |
 | --- | --- | --- |
@@ -18,6 +18,15 @@ These are decisions adopted in the proposal. Their implementation and verificati
 | D10 | Pool numerators and denominators before computing ratios. | A quiet interval cannot outweigh a busy one. |
 | D11 | Store unsettled choices in a policy registry with assumption IDs. | An organiser’s answer can change one rule and its tests. |
 | D12 | Keep calculations in engines and isolate scenario inputs. | Reports agree and hypothetical events leave the baseline intact. |
+
+### Foundation and staffing decisions
+
+| ID | Adopted choice | Reason |
+| --- | --- | --- |
+| D13 | Use 40-digit decimal maths for the recurrence and exponential. Recheck close service levels at 90 digits. | Keep threshold decisions independent of display rounding. |
+| D14 | Save the requested export in memory and replace the report only after a successful command file. | A later invalid input preserves the last complete CSV. |
+| D15 | Accept partial fixtures and verify a complete week separately. | A student can calculate three examples by hand. |
+| D16 | Preserve the approved design as a baseline. Update the separate traceability matrix on each release. | The reviewer can distinguish a planned test from a passing one. |
 
 ### Implementation constraints
 

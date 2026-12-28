@@ -2,7 +2,7 @@
 
 The specification identifies PL Shwetha Uma as the primary student. Module allocation and individual contributions for Patricia Ramchiary, PL Shwetha Uma, Prajan S S await confirmation. Record confirmed contributions against actual work. The role descriptions in section 4.1 describe software responsibilities.
 
-AI assistance supported Stage 1 drafting and diagram preparation. Application work awaits approval.
+The student confirmed design approval. AI assistance supported design, diagrams, foundation code, staffing, synthetic examples, tests, verification and documentation. Individual ownership and contributions await team confirmation.
 
 ## 4.1   Module responsibilities
 
