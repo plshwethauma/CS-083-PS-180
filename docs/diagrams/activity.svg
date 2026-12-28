@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="468" height="303" preserveAspectRatio="xMinYMin meet" viewBox="0 0 468 303" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Activity</title>
+	
+	<clipPath id="clip">
+		<rect x="0" y="0" width="468" height="303"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-303)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="186" y="242" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="212.501953125" y="255.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,511) scale(1,-1)">Off shift</text>
+			<rect x="186" y="132" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="209.666015625" y="145.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,291) scale(1,-1)">Available</text>
+			<rect x="17" y="132" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="46.4990234375" y="145.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,291) scale(1,-1)">On call</text>
+			<rect x="354" y="132" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="377.49609375" y="145.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,291) scale(1,-1)">On break</text>
+			<rect x="17" y="11" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="42.3271484375" y="24.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,49) scale(1,-1)">Training</text>
+			<rect x="186" y="11" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="215.9970703125" y="24.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,49) scale(1,-1)">Absent</text>
+			<rect x="354" y="11" width="96" height="34" rx="12" ry="12" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="381.0087890625" y="24.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 12px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,49) scale(1,-1)">Meeting</text>
+			<circle cx="234" cy="297" r="4" style="stroke: rgb(9%,13%,16%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,13%,16%); fill-rule: evenodd;"/>
+			<path d="M 234,293 L 234,276 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="234 276, 237 282, 231 282" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<path d="M 218,242 L 218,166 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="218 166, 221 172, 215 172" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="162.25244140625" y="200.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,401) scale(1,-1)">start shift</text>
+			<path d="M 251,166 L 251,242 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="251 242, 248 236, 254 236" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="266.4716796875" y="200.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,401) scale(1,-1)">finish shift</text>
+			<path d="M 186,158 L 113,158 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="113 158, 119 155, 119 161" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="134.83984375" y="165.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,331) scale(1,-1)">answer</text>
+			<path d="M 113,139 L 186,139 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="186 139, 180 142, 180 136" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="135.123046875" y="123.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,247) scale(1,-1)">release</text>
+			<path d="M 282,158 L 354,158 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="354 158, 348 161, 348 155" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="306.61572265625" y="165.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,331) scale(1,-1)">pause</text>
+			<path d="M 354,139 L 282,139 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="282 139, 288 136, 288 142" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="303.5615234375" y="123.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,247) scale(1,-1)">resume</text>
+			<path d="M 196,132 L 78,45 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="78 45, 84.6096 46.14594, 81.04901 50.97524" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="95.8916015625" y="92.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,185) scale(1,-1)">begin</text>
+			<path d="M 99,45 L 216,132 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="216 132, 209.3951 130.8272, 212.9753 126.0124" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="157.0615234375" y="75.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,151) scale(1,-1)">return</text>
+			<path d="M 272,132 L 389,45 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="389 45, 385.9753 50.9876, 382.3951 46.17283" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="351.8916015625" y="92.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,185) scale(1,-1)">begin</text>
+			<path d="M 369,45 L 252,132 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="252 132, 255.0247 126.0124, 258.6049 130.8272" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="284.0615234375" y="74.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,149) scale(1,-1)">return</text>
+			<path d="M 221,132 L 221,45 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="221 45, 224 51, 218 51" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="180.453125" y="56.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,113) scale(1,-1)">leave</text>
+			<path d="M 246,45 L 246,132 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="246 132, 243 126, 249 126" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,28%,35%); fill-rule: evenodd;"/>
+			<text x="259.0615234375" y="101.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,203) scale(1,-1)">return</text>
+		</g>
+	</g>
+</svg>

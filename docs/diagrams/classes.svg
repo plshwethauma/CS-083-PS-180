@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="468" height="440" preserveAspectRatio="xMinYMin meet" viewBox="0 0 468 440" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Classes</title>
+	
+	<clipPath id="clip">
+		<rect x="0" y="0" width="468" height="440"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-440)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="383" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="419" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="30.036328124999997" y="425.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,851) scale(1,-1)">ForecastInterval</text>
+			<text x="45.0615234375" y="405.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,811) scale(1,-1)">calls, AHT</text>
+			<text x="39.22900390625" y="391.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,783) scale(1,-1)">slot, language</text>
+			<rect x="168" y="383" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="168" y="419" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="187.205078125" y="425.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,851) scale(1,-1)">StaffingRequirement</text>
+			<text x="203.46044921875" y="405.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,811) scale(1,-1)">active, rostered</text>
+			<text x="200.25732421875" y="391.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,783) scale(1,-1)">Pw, achieved SL</text>
+			<rect x="335" y="383" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="335" y="419" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="369.815234375" y="425.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,851) scale(1,-1)">ServiceTarget</text>
+			<text x="367.2646484375" y="405.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,811) scale(1,-1)">answer time, cap</text>
+			<text x="373.2265625" y="391.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,783) scale(1,-1)">SL, shrinkage</text>
+			<rect x="1" y="288" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="324" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="28.012695312499993" y="330.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,661) scale(1,-1)">CoverageInterval</text>
+			<text x="27.849609375" y="310.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,621) scale(1,-1)">scheduled, required</text>
+			<text x="37.283203125" y="296.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,593) scale(1,-1)">deficit, surplus</text>
+			<rect x="168" y="288" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="168" y="324" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="197.30546875" y="330.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,661) scale(1,-1)">ShiftAssignment</text>
+			<text x="203.1796875" y="310.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,621) scale(1,-1)">date, languages</text>
+			<text x="203.4482421875" y="296.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,593) scale(1,-1)">night, transport</text>
+			<rect x="335" y="288" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="335" y="324" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="373.5603515625" y="330.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,661) scale(1,-1)">ShiftPattern</text>
+			<text x="382.67236328125" y="310.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,621) scale(1,-1)">start, end</text>
+			<text x="378.2216796875" y="296.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,593) scale(1,-1)">lunch, slots</text>
+			<rect x="1" y="193" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="229" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="36.097070312499994" y="235.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,471) scale(1,-1)">AgentActivity</text>
+			<text x="36.736328125" y="215.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,431) scale(1,-1)">planned, actual</text>
+			<text x="48.67236328125" y="201.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,403) scale(1,-1)">start, end</text>
+			<rect x="168" y="193" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="168" y="229" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="220.7130859375" y="235.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,471) scale(1,-1)">Agent</text>
+			<text x="215.6650390625" y="215.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,431) scale(1,-1)">ID, skills</text>
+			<text x="198.73388671875" y="201.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,403) scale(1,-1)">dates, availability</text>
+			<rect x="335" y="193" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="335" y="229" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="370.9578125" y="235.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,471) scale(1,-1)">CSATRecord</text>
+			<text x="381.14404296875" y="215.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,431) scale(1,-1)">survey ID</text>
+			<text x="379.623046875" y="201.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,403) scale(1,-1)">date, score</text>
+			<rect x="1" y="98" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="134" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="37.5265625" y="140.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,281) scale(1,-1)">QualityAudit</text>
+			<text x="50.4765625" y="120.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,241) scale(1,-1)">audit ID</text>
+			<text x="45.623046875" y="106.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,213) scale(1,-1)">date, score</text>
+			<rect x="168" y="98" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="168" y="134" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="191.84140624999998" y="140.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,281) scale(1,-1)">AgentPerformance</text>
+			<text x="198.46044921875" y="120.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,241) scale(1,-1)">month, adherence</text>
+			<text x="197.34228515625" y="106.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,213) scale(1,-1)">occupancy, CSAT</text>
+			<rect x="335" y="98" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="335" y="134" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="357.9654296875" y="140.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,281) scale(1,-1)">IncentiveStatement</text>
+			<text x="367.95068359375" y="120.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,241) scale(1,-1)">base, multipliers</text>
+			<text x="358.0947265625" y="106.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,213) scale(1,-1)">reasons, final amount</text>
+			<rect x="1" y="3" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1" y="39" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="34.36035156249999" y="45.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,91) scale(1,-1)">ActualInterval</text>
+			<text x="34.509765625" y="25.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,51) scale(1,-1)">queue, date, slot</text>
+			<text x="45.47900390625" y="11.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,23) scale(1,-1)">call counts</text>
+			<rect x="168" y="3" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="168" y="39" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="199.3265625" y="45.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,91) scale(1,-1)">RuleEvaluation</text>
+			<text x="202.77197265625" y="25.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,51) scale(1,-1)">entity reference</text>
+			<text x="195.96044921875" y="11.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,23) scale(1,-1)">rule, action, reason</text>
+			<rect x="335" y="3" width="132" height="56" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="335" y="39" width="132" height="20" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,94%); fill-rule: evenodd;"/>
+			<text x="367.4919921875" y="45.7" style="font-family: Times New Roman,serif; font-weight:bold; font-size: 10.4px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,91) scale(1,-1)">ScenarioResult</text>
+			<text x="366.0146484375" y="25.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,51) scale(1,-1)">baseline, changes</text>
+			<text x="370.4482421875" y="11.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,23) scale(1,-1)">deltas, findings</text>
+			<path d="M 133,411 L 168,411 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="140.75" y="415.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,831) scale(1,-1)">1</text>
+			<text x="151.25" y="398.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,797) scale(1,-1)">0..1</text>
+			<path d="M 300,411 L 335,411 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="303.25" y="415.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,831) scale(1,-1)">0..*</text>
+			<text x="322.75" y="398.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,797) scale(1,-1)">1</text>
+			<path d="M 67,383 L 67,344 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="52.5" y="370.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,741) scale(1,-1)">1</text>
+			<text x="72.5" y="349.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,699) scale(1,-1)">0..1</text>
+			<path d="M 133,316 L 168,316 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="136.25" y="320.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,641) scale(1,-1)">0..*</text>
+			<text x="151.25" y="303.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,607) scale(1,-1)">0..*</text>
+			<path d="M 300,316 L 335,316 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="303.25" y="320.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,641) scale(1,-1)">0..*</text>
+			<text x="322.75" y="303.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,607) scale(1,-1)">1</text>
+			<path d="M 234,288 L 234,249 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="214.5" y="275.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,551) scale(1,-1)">0..*</text>
+			<text x="244.5" y="254.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,509) scale(1,-1)">1</text>
+			<path d="M 133,221 L 168,221 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="136.25" y="225.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,451) scale(1,-1)">0..*</text>
+			<text x="155.75" y="208.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,417) scale(1,-1)">1</text>
+			<path d="M 300,221 L 335,221 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="307.75" y="225.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,451) scale(1,-1)">1</text>
+			<text x="318.25" y="208.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,417) scale(1,-1)">0..*</text>
+			<path d="M 234,193 L 234,154 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="219.5" y="180.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,361) scale(1,-1)">1</text>
+			<text x="239.5" y="159.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,319) scale(1,-1)">0..*</text>
+			<path d="M 133,126 L 168,126 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="136.25" y="130.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,261) scale(1,-1)">0..*</text>
+			<text x="151.25" y="113.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,227) scale(1,-1)">0..1</text>
+			<path d="M 300,126 L 335,126 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="307.75" y="130.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,261) scale(1,-1)">1</text>
+			<text x="318.25" y="113.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,227) scale(1,-1)">0..1</text>
+			<path d="M 234,98 L 234,59 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="214.5" y="85.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,171) scale(1,-1)">0..1</text>
+			<text x="239.5" y="64.7" style="font-family: Times New Roman,serif; font-size: 10px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,129) scale(1,-1)">0..*</text>
+			<path d="M 300,31 L 335,31 Z" style="stroke: rgb(14%,28%,35%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="303.25" y="35.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,71) scale(1,-1)">0..*</text>
+			<text x="318.25" y="18.7" style="font-family: Times New Roman,serif; font-size: 9px;fill: rgb(9%,13%,16%); stroke:none;" transform="translate(0,37) scale(1,-1)">0..1</text>
+		</g>
+	</g>
+</svg>
