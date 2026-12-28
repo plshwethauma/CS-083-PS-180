@@ -66,7 +66,7 @@ def wait_probability(traffic: Fraction, agents: int) -> float:
     raise ArithmeticError("stable staffing search ended unexpectedly")
 
 
-def service_level(traffic: Fraction, agents: int, waiting: Decimal,
+def service_level(traffic: Fraction, agents: int, waiting: Decimal | float,
                   aht_seconds: Fraction, target_seconds: Fraction, precision: int = 40) -> Decimal:
     """Subtract the probability of still waiting at the answer deadline."""
     if type(agents) is not int or agents <= 0 or agents <= traffic or traffic < 0:
@@ -76,4 +76,5 @@ def service_level(traffic: Fraction, agents: int, waiting: Decimal,
     with localcontext() as ctx:
         ctx.prec = precision
         delay = (agents - Fraction(str(traffic))) * Fraction(str(target_seconds)) / Fraction(str(aht_seconds))
-        return 1 - waiting * (-as_decimal(delay)).exp()
+        probability = waiting if isinstance(waiting, Decimal) else Decimal(str(waiting))
+        return 1 - probability * (-as_decimal(delay)).exp()

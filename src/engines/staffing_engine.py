@@ -31,7 +31,7 @@ def minimum_sl(traffic: Fraction, aht: Fraction, target: ServiceTarget,
         candidates = stable_probabilities(traffic)
     for n, waiting in candidates:
         level = service_level(traffic, n, waiting, aht, target.target_seconds)
-        if abs(Fraction(level) - target.target_sl) <= Fraction(1, 10**12):
+        if abs(Fraction(level) - Fraction(str(target.target_sl))) <= Fraction(1, 10**12):
             # Only the close comparison gets a second pass at 90 decimal digits.
             for candidate, precise_wait in stable_probabilities(traffic, precision=90):
                 if candidate == n:

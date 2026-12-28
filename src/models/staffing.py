@@ -56,9 +56,9 @@ class ServiceTarget:
             raise ValueError("interval_minutes must be 30")
         if not 0 < self.target_sl < 1:
             raise ValueError("target_sl must be between 0 and 1, exclusive")
-        if not 0 < self.max_occupancy <= 1:
+        if isinstance(self.max_occupancy, bool) or not 0 < self.max_occupancy <= 1:
             raise ValueError("max_occupancy must be in (0, 1]")
-        if not 0 < self.target_seconds < float("inf"):
+        if isinstance(self.target_seconds, bool) or not 0 < self.target_seconds < float("inf"):
             raise ValueError("target_seconds must be positive and finite")
 
 
