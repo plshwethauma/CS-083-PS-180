@@ -1,0 +1,10 @@
+{
+  "shift_hours": 9,
+  "earliest_start": "06:00",
+  "latest_start": "14:00",
+  "step_minutes": 30,
+  "lunch_minutes": 60,
+  "lunch_offset_hours": 4,
+  "night_threshold": "22:00",
+  "night_minimum": 2
+}

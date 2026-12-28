@@ -1,0 +1,12 @@
+{
+  "interval_minutes": 30,
+  "target_sl": 0.80,
+  "target_seconds": 20,
+  "max_occupancy": 0.85,
+  "shrinkage": {
+    "breaks": 0.08,
+    "training": 0.04,
+    "absenteeism": 0.06,
+    "meetings": 0.02
+  }
+}

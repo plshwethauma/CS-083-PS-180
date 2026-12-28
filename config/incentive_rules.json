@@ -1,0 +1,12 @@
+{
+  "occupancy_bands": [0.75, 0.85, 0.90],
+  "bases": [3000, 4500],
+  "adherence_min": 0.90,
+  "reduced_factor": 0.5,
+  "csat_min": 4.0,
+  "premium_min": 4.5,
+  "premium_factor": 1.2,
+  "survey_min": 30,
+  "qa_min": 70,
+  "days_min": 10
+}
