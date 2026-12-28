@@ -1,0 +1,6 @@
+# Synthetic forecasting week. All file paths are relative to the project root.
+LOAD_FORECASTS data/sample/forecasts.csv
+LOAD_TARGETS config/service_targets.json
+COMPUTE_STAFFING
+PRINT_STAFFING
+EXPORT_REPORTS

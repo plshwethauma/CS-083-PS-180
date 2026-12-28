@@ -1,0 +1,5 @@
+# Three intervals for a viva. Print only, keeping the weekly export intact.
+LOAD_FORECASTS tests/fixtures/small.csv
+LOAD_TARGETS config/service_targets.json
+COMPUTE_STAFFING
+PRINT_STAFFING

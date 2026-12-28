@@ -1,0 +1,13 @@
+# All implemented stages. Monthly inputs are validated only.
+LOAD_FORECASTS data/sample/forecasts.csv
+LOAD_TARGETS config/service_targets.json
+LOAD_AGENTS data/sample/agents.csv
+COMPUTE_STAFFING
+
+LOAD_ACTUALS data/sample/actuals.csv
+LOAD_ACTIVITY data/sample/activity.csv
+LOAD_CSAT data/sample/csat.csv
+LOAD_QA data/sample/qa.csv
+
+PRINT_STAFFING
+EXPORT_REPORTS
